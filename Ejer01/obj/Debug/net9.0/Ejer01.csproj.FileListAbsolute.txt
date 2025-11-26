@@ -1,0 +1,14 @@
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\bin\Debug\net9.0\Ejer01.exe
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\bin\Debug\net9.0\Ejer01.deps.json
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\bin\Debug\net9.0\Ejer01.runtimeconfig.json
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\bin\Debug\net9.0\Ejer01.dll
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\bin\Debug\net9.0\Ejer01.pdb
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\Ejer01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\Ejer01.AssemblyInfoInputs.cache
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\Ejer01.AssemblyInfo.cs
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\Ejer01.csproj.CoreCompileInputs.cache
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\Ejer01.dll
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\refint\Ejer01.dll
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\Ejer01.pdb
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\Ejer01.genruntimeconfig.cache
+C:\Users\Ruth\Documents\Practica Apis\Ejer01\obj\Debug\net9.0\ref\Ejer01.dll
